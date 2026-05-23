@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Large raw datasets and intermediate processing outputs
+dataset/en.openfoodfacts.org.products.csv.gz
+dataset/fmcg_sales_dataset_1.csv
+dataset/amazon_review_dataset/
+dataset/*.json
+dataset/generated_constants.ts
